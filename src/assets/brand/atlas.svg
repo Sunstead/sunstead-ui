@@ -8,7 +8,7 @@
    version="1.1"
    id="svg1"
    inkscape:version="1.4 (e7c3feb1, 2024-10-09)"
-   sodipodi:docname="icon_app_3.svg"
+   sodipodi:docname="icon_app.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -25,8 +25,8 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      inkscape:zoom="26"
-     inkscape:cx="-2.3653846"
-     inkscape:cy="8.8461538"
+     inkscape:cx="-0.59615385"
+     inkscape:cy="13"
      inkscape:current-layer="layer1"
      showgrid="false">
     <inkscape:grid
@@ -47,25 +47,25 @@
   <defs
      id="defs1">
     <linearGradient
-       id="linearGradient1"
+       id="linearGradient16"
        inkscape:collect="always">
       <stop
-         style="stop-color:#686eff;stop-opacity:1;"
+         style="stop-color:#ffffff;stop-opacity:1;"
          offset="0"
-         id="stop1" />
+         id="stop16" />
       <stop
-         style="stop-color:#7586ff;stop-opacity:1;"
+         style="stop-color:#ffffff;stop-opacity:1;"
          offset="1"
-         id="stop2" />
+         id="stop17" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
-       xlink:href="#linearGradient1"
-       id="linearGradient2"
-       x1="8"
-       y1="16"
-       x2="8"
-       y2="0"
+       xlink:href="#linearGradient16"
+       id="linearGradient17"
+       x1="0"
+       y1="8"
+       x2="16"
+       y2="8"
        gradientUnits="userSpaceOnUse" />
   </defs>
   <g
@@ -73,7 +73,7 @@
      inkscape:groupmode="layer"
      id="layer1">
     <rect
-       style="fill:url(#linearGradient2);fill-opacity:1;stroke-width:0.857;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+       style="fill:url(#linearGradient17);fill-opacity:1;stroke-width:0.857;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
        id="rect16"
        width="16"
        height="16"
@@ -82,7 +82,7 @@
        ry="4" />
     <path
        id="path13"
-       style="fill:#ffffff;fill-opacity:1;stroke-width:0.75298;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+       style="fill:#686eff;fill-opacity:1;stroke-width:0.75298;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
        inkscape:transform-center-x="0.0011883337"
        inkscape:transform-center-y="0.0011879637"
        d="m 2.0007915,9.028974 a 3.5144868,3.5144867 0 0 1 4.9702362,0 3.5144868,3.5144867 0 0 1 0,4.970234 z m 11.9992095,-2e-7 a 3.5144868,3.5144867 0 0 0 -4.9702358,0 3.5144868,3.5144867 0 0 0 0,4.9702342 z m 0,-2.0587391 a 3.5144868,3.5144867 0 0 1 -4.9702354,0 3.5144868,3.5144867 0 0 1 0,-4.9702347 z m -11.999209,1e-7 a 3.5144868,3.5144867 0 0 0 4.9702348,0 3.5144868,3.5144867 0 0 0 0,-4.9702346 z" />
