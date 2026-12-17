@@ -2,12 +2,12 @@
 import type { SVGProps } from 'react';
 export function AtlasMark(props: SVGProps<SVGSVGElement>) {
   return <svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" viewBox="0 0 16 16" {...props}><defs><linearGradient id="sunstead-atlas-a"><stop offset={0} style={{
-          stopColor: "#686eff",
+          stopColor: "#fff",
           stopOpacity: 1
         }} /><stop offset={1} style={{
-          stopColor: "#7586ff",
+          stopColor: "#fff",
           stopOpacity: 1
-        }} /></linearGradient><linearGradient xlinkHref="#sunstead-atlas-a" id="sunstead-atlas-b" x1={8} x2={8} y1={16} y2={0} gradientUnits="userSpaceOnUse" /></defs><rect width={16} height={16} ry={4} style={{
+        }} /></linearGradient><linearGradient xlinkHref="#sunstead-atlas-a" id="sunstead-atlas-b" x1={0} x2={16} y1={8} y2={8} gradientUnits="userSpaceOnUse" /></defs><rect width={16} height={16} ry={4} style={{
       fill: "url(#sunstead-atlas-b)",
       fillOpacity: 1,
       strokeWidth: 0.857,
@@ -15,7 +15,7 @@ export function AtlasMark(props: SVGProps<SVGSVGElement>) {
       strokeLinejoin: "round",
       paintOrder: "stroke fill markers"
     }} /><path d="M2 9.029a3.514 3.514 0 0 1 4.971 0 3.514 3.514 0 0 1 0 4.97zm12 0a3.514 3.514 0 0 0-4.97 0 3.514 3.514 0 0 0 0 4.97zm0-2.059a3.514 3.514 0 0 1-4.97 0 3.514 3.514 0 0 1 0-4.97zm-12 0a3.514 3.514 0 0 0 4.971 0 3.514 3.514 0 0 0 0-4.97z" style={{
-      fill: "#fff",
+      fill: "#686eff",
       fillOpacity: 1,
       strokeWidth: 0.75298,
       strokeLinecap: "round",
