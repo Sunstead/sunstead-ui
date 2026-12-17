@@ -1,30 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-  <!-- Built from Helion app/src/assets/app.icon, light appearance: its gradient fill and the halo, gear and core
-       layers, stacked as Icon Composer orders them (the gear is twelve exact 30 degree teeth). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+  <!-- Helion's tile (horizon). Written by Helion's app/scripts/use-icon.mjs from
+       app/design/icon/candidate-horizon.svg; change it there and run that again. -->
   <defs>
-    <linearGradient id="hel-fill" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ed8200"/>
-      <stop offset="1" stop-color="#903f0b"/>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#171719"/>
+      <stop offset="1" stop-color="#0a0a0b"/>
     </linearGradient>
   </defs>
-  <rect width="1024" height="1024" rx="229" fill="url(#hel-fill)"/>
-  <g transform="scale(64)">
-<defs>
-  <radialGradient id="ha-h" cx="8" cy="8" r="6.64" gradientUnits="userSpaceOnUse">
-   <stop offset="0" stop-color="#fffdf0"/>
-   <stop offset=".3" stop-color="#fff2b0" stop-opacity=".6"/>
-   <stop offset="1" stop-color="#ffd060" stop-opacity="0"/>
-  </radialGradient>
- </defs>
- <circle cx="8" cy="8" r="6.64" fill="url(#ha-h)"/>
-<defs>
-  <radialGradient id="ge-g" cx="8" cy="8" r="6.64" gradientUnits="userSpaceOnUse">
-   <stop offset=".3" stop-color="#fff"/>
-   <stop offset=".7" stop-color="#fdeab0"/>
-   <stop offset="1" stop-color="#f3be5e"/>
-  </radialGradient>
- </defs>
- <path fill="url(#ge-g)" fill-rule="evenodd" d="M7.3836 3.6686L7.7567 1.3645L8.2433 1.3645L8.6164 3.6686A4.3750 4.3750 0 0 1 9.6318 3.9407L9.6318 3.9407L11.1071 2.1318L11.5285 2.3751L10.6995 4.5572A4.3750 4.3750 0 0 1 11.4428 5.3005L11.4428 5.3005L13.6249 4.4715L13.8682 4.8929L12.0593 6.3682A4.3750 4.3750 0 0 1 12.3314 7.3836L12.3314 7.3836L14.6355 7.7567L14.6355 8.2433L12.3314 8.6164A4.3750 4.3750 0 0 1 12.0593 9.6318L12.0593 9.6318L13.8682 11.1071L13.6249 11.5285L11.4428 10.6995A4.3750 4.3750 0 0 1 10.6995 11.4428L10.6995 11.4428L11.5285 13.6249L11.1071 13.8682L9.6318 12.0593A4.3750 4.3750 0 0 1 8.6164 12.3314L8.6164 12.3314L8.2433 14.6355L7.7567 14.6355L7.3836 12.3314A4.3750 4.3750 0 0 1 6.3682 12.0593L6.3682 12.0593L4.8929 13.8682L4.4715 13.6249L5.3005 11.4428A4.3750 4.3750 0 0 1 4.5572 10.6995L4.5572 10.6995L2.3751 11.5285L2.1318 11.1071L3.9407 9.6318A4.3750 4.3750 0 0 1 3.6686 8.6164L3.6686 8.6164L1.3645 8.2433L1.3645 7.7567L3.6686 7.3836A4.3750 4.3750 0 0 1 3.9407 6.3682L3.9407 6.3682L2.1318 4.8929L2.3751 4.4715L4.5572 5.3005A4.3750 4.3750 0 0 1 5.3005 4.5572L5.3005 4.5572L4.4715 2.3751L4.8929 2.1318L6.3682 3.9407A4.3750 4.3750 0 0 1 7.3836 3.6686ZM5.3600 8.0000A2.6400 2.6400 0 1 0 10.6400 8.0000A2.6400 2.6400 0 1 0 5.3600 8.0000Z"/>
- <circle cx="8" cy="8" r="1.81" fill="#fff"/>
-  </g>
+  <rect width="16" height="16" rx="4" fill="url(#ground)"/>
+  <path fill="#f4f2ed" d="M3.237 9.75A0.6 0.6 0 0 1 2.654 9.291A5.5 5.5 0 1 1 13.346 9.291A0.6 0.6 0 0 1 12.763 9.75Z M4.429 11L11.571 11A0.5 0.5 0 0 1 11.928 11.85A5.5 5.5 0 0 1 4.072 11.85A0.5 0.5 0 0 1 4.429 11Z"/>
 </svg>
